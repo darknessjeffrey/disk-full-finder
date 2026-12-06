@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # disk-full-finder
 # Problem: your disk is full and you have no idea what is eating the space.
 # This script shows total disk usage, the 10 largest folders and the
